@@ -1,0 +1,239 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0; 
+    color: #333;
+}
+
+
+header {
+    background-color: #007bff; 
+    color: white;
+    padding: 15px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.header-content {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header h1 {
+    font-size: 24px;
+    margin: 0;
+}
+header a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+header a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px 0;
+}
+h2 {
+    font-size: 28px;
+    text-align: center;
+    color: #007bff;
+    margin-bottom: 25px;
+}
+
+
+#packageGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+.package-card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-decoration: none; 
+    color: inherit;
+    display: block;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.package-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+.package-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+.card-content {
+    padding: 15px;
+}
+.card-content h3 {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+.card-content .package-duration {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+}
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+.card-price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #dc3545; 
+}
+.card-view-button {
+    font-size: 14px;
+    font-weight: bold;
+    color: #007bff;
+    border: 1px solid #007bff;
+    padding: 5px 12px;
+    border-radius: 20px;
+    transition: background-color 0.3s, color 0.3s;
+}
+.card-view-button:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+
+
+
+.detail-view-container {
+    display: none;
+    padding-top: 20px;
+}
+
+
+.detail-view-container:target {
+    display: block; 
+}
+
+
+.detail-view-container:target ~ #listingView {
+    display: none;
+}
+
+
+.detail-view-container:target ~ main .hidden-on-list {
+    display: block;
+}
+
+
+.hidden-on-list {
+    display: none;
+}
+
+
+#listingView {
+    display: block;
+}
+
+
+.detail-card {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    padding: 30px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+.detail-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+}
+.detail-header h2 {
+    font-size: 32px;
+    color: #333;
+    text-align: left;
+    margin: 0;
+}
+.detail-price {
+    font-size: 32px;
+    font-weight: bold;
+    color: #dc3545;
+}
+.detail-image-box img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+.buy-button {
+    display: block;
+    text-align: center;
+    background-color: #28a745;
+    color: white;
+    font-weight: bold;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+    margin-bottom: 30px;
+}
+.buy-button:hover {
+    background-color: #218838;
+}
+.itinerary-section h3 {
+    font-size: 22px;
+    color: #007bff;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+.itinerary-day {
+    background-color: #e9f5ff; 
+    padding: 12px;
+    border-left: 5px solid #007bff;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+.itinerary-day strong {
+    color: #007bff;
+}
+
+
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    header h1 {
+        margin-bottom: 10px;
+    }
+    .detail-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .detail-price {
+        margin-top: 10px;
+    }
+}

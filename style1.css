@@ -1,0 +1,65 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: greenyellow;
+    color: #d65a00;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    background-color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+/* Main layout */
+main {
+    display: grid;
+    grid-template-columns: 2fr 1fr; /* Main content on left, sidebar on right */
+    gap: 20px;
+    flex-grow: 1;
+}
+
+/* Main Content */
+.main-content {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 1.2rem;
+    font-style: italic;
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 1.2rem;
+    font-style: italic;
+}
+
+/* Footer */
+footer {
+    background-color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    margin-top: 20px;
+}

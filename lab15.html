@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile Card</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <style>
+        :root {
+            --primary-color: #4f46e5;
+        }
+        .text-inter {
+            font-family: 'Inter', sans-serif;
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--primary-color);
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 flex items-center justify-center min-h-screen p-4 text-inter">
+
+    <div class="w-full max-w-lg bg-white shadow-xl rounded-2xl overflow-hidden transform transition duration-500 hover:shadow-2xl">
+        
+        <header class="bg-gradient-to-r from-indigo-500 to-purple-600 p-8 pt-16 relative">
+            
+            <div class="absolute -top-16 left-1/2 transform -translate-x-1/2">
+                <img class="w-32 h-32 rounded-full border-4 border-white shadow-lg object-cover bg-white" 
+                     src="https://placehold.co/128x128/7e75e9/ffffff?text=JD" 
+                     onerror="this.onerror=null; this.src='https://placehold.co/128x128/7e75e9/ffffff?text=User';" 
+                     alt="Profile Photo">
+            </div>
+
+            <div class="text-center mt-8 text-white">
+                <h1 class="text-3xl font-extrabold tracking-tight">BABA N</h1>
+                <p class="text-lg font-light opacity-80 mt-1">Student at RV UNIVERSITY</p>
+            </div>
+        </header>
+
+        <main class="p-8 space-y-8">
+            
+            <section class="border-b pb-6 border-gray-100">
+                <h2 class="text-xl font-semibold text-gray-800 mb-3 flex items-center">
+                    <i class="fas fa-user-circle mr-2 text-indigo-500"></i> Biography
+                </h2>
+                <p class="text-gray-600 leading-relaxed text-sm sm:text-base">
+                Baba N is a student at RV UNIVERSITY, Bengaluru, Karnataka. He is persuing Bsc. Hons in Computer Science. He has the knowledge of C Programming, Web/UX design, Linux and Shell programming and Python
+                </p>
+            </section>
+
+            <section class="border-b pb-6 border-gray-100">
+                <h2 class="text-xl font-semibold text-gray-800 mb-3 flex items-center">
+                    <i class="fas fa-address-book mr-2 text-indigo-500"></i> Contact Details
+                </h2>
+                <ul class="space-y-3 text-sm">
+                    <li class="flex items-center text-gray-700">
+                        <i class="fas fa-envelope w-5 mr-3 text-gray-500"></i>
+                        <span class="font-medium">Email:</span> 
+                        <a href="aarnav.tiwari2006@gmail.com" class="ml-2 text-indigo-600 hover:text-indigo-800 transition">aarnav.tiwari2006@gmail.com</a>
+                    </li>
+                    <li class="flex items-center text-gray-700">
+                        <i class="fas fa-phone-alt w-5 mr-3 text-gray-500"></i>
+                        <span class="font-medium">Phone:</span> 
+                        <a href="tel:+917292968222" class="ml-2 text-indigo-600 hover:text-indigo-800 transition">+917292968222</a>
+                    </li>
+                    <li class="flex items-center text-gray-700">
+                        <i class="fas fa-map-marker-alt w-5 mr-3 text-gray-500"></i>
+                        <span class="font-medium">Location:</span> 
+                        <span class="ml-2">Bengaluru, Karnataka</span>
+                    </li>
+                </ul>
+            </section>
+
+            <section>
+                <h2 class="text-xl font-semibold text-gray-800 mb-4 flex items-center">
+                    <i class="fas fa-share-alt mr-2 text-indigo-500"></i> Connect Online
+                </h2>
+                <div class="flex flex-wrap gap-4 justify-center sm:justify-start">
+                    
+                    <a href="#" target="_blank" class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-700 text-white shadow-md hover:bg-blue-800 transition duration-300 transform hover:scale-105" aria-label="LinkedIn Profile">
+                        <i class="fab fa-linkedin-in text-lg"></i>
+                    </a>
+                    
+                    <a href="#" target="_blank" class="flex items-center justify-center w-12 h-12 rounded-full bg-gray-800 text-white shadow-md hover:bg-gray-900 transition duration-300 transform hover:scale-105" aria-label="GitHub Profile">
+                        <i class="fab fa-github text-lg"></i>
+                    </a>
+
+                    <a href="#" target="_blank" class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-400 text-white shadow-md hover:bg-blue-500 transition duration-300 transform hover:scale-105" aria-label="Twitter Profile">
+                        <i class="fab fa-twitter text-lg"></i>
+                    </a>
+
+                    <a href="#" target="_blank" class="flex items-center justify-center w-12 h-12 rounded-full bg-pink-500 text-white shadow-md hover:bg-pink-600 transition duration-300 transform hover:scale-105" aria-label="Dribbble Portfolio">
+                        <i class="fab fa-dribbble text-lg"></i>
+                    </a>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+</body>
+</html>

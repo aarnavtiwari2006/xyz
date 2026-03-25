@@ -1,0 +1,104 @@
+/* Basic Reset and Setup */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #4b0082 0%, #8a2be2 50%, #00bfff 100%);
+}
+
+.form-container {
+    width: 90%;
+    max-width: 400px; 
+    padding: 40px 30px;
+    background-color: white;
+    border-radius: 15px; /* Rounded corners for the form card */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.form-title {
+    text-align: center;
+    font-size: 2em;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.input-group {
+    position: relative;
+    margin-bottom: 25px; 
+}
+
+.input-group input,
+.input-group textarea {
+    width: 100%;
+    padding: 8px 0;
+    border: none;
+    border-bottom: 1px solid #ccc; 
+    font-size: 1em;
+    outline: none; 
+    color: #333;
+    background: transparent;
+    transition: border-bottom-color 0.3s;
+}
+
+.input-group textarea {
+    resize: none;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+    border-bottom-color: #5d5d5d;
+}
+
+.input-group label {
+    position: absolute;
+    top: 8px;
+    left: 0;
+    font-size: 1em;
+    color: #999;
+    pointer-events: none;
+    transition: all 0.3s ease;
+}
+
+.input-group input:focus + label,
+.input-group input:not(:placeholder-shown) + label,
+.input-group textarea:focus + label,
+.input-group textarea:not(:placeholder-shown) + label {
+    top: -15px;
+    font-size: 0.8em;
+    color: #555;
+}
+
+
+.submit-button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    background: linear-gradient(to right, #4169e1, #8a2be2); 
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.submit-button:hover {
+    background: linear-gradient(to right, #3457b8, #6a1aae);
+    transform: translateY(-1px);
+}
+
+.submit-button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
